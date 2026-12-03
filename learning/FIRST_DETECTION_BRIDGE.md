@@ -25,7 +25,7 @@ The paper's formalism starts with the projection onto a detection subspace and i
 
 ## Work through a two-site detector
 
-Take two sites with one detector at site 1, a real hopping amplitude $`g>0`$, and a walker initially at site 0. The Hamiltonian is $`gX`$, where $`X`$ swaps the two sites. Free evolution for time $`\tau`$ gives site-0 amplitude $`\cos(g\tau)`$ and site-1 amplitude $`-i\sin(g\tau)`$. A null result leaves the site-0 component. After $`n`$ tests spaced by $`\tau`$ the survival probability is exactly
+Take two sites with one detector at site 1, a real hopping amplitude $`g\gt 0`$, and a walker initially at site 0. The Hamiltonian is $`gX`$, where $`X`$ swaps the two sites. Free evolution for time $`\tau`$ gives site-0 amplitude $`\cos(g\tau)`$ and site-1 amplitude $`-i\sin(g\tau)`$. A null result leaves the site-0 component. After $`n`$ tests spaced by $`\tau`$ the survival probability is exactly
 
 ```math
 S_n=\cos^{2n}(g\tau).

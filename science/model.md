@@ -25,14 +25,14 @@ For fixed $`L`$ and confidence $`p`$, as $`\delta\to0`$ through sufficiently sma
 
 | Installed budget $`m`$ | Optimized deadline |
 | --- | --- |
-| $`m<4`$ | Impossible |
-| $`4\leq m<2L-2`$ | $`\Theta_{L,p}(\lvert\delta\rvert^{-1})`$ |
-| $`2L-2\leq m<L^2`$ | $`\Theta_{L,p}(1)`$ |
+| $`m\lt 4`$ | Impossible |
+| $`4\leq m\lt 2L-2`$ | $`\Theta_{L,p}(\lvert\delta\rvert^{-1})`$ |
+| $`2L-2\leq m\lt L^2`$ | $`\Theta_{L,p}(1)`$ |
 | $`m=L^2`$ | Zero elapsed time with co-timed tests |
 
 At exact isotropy, the minimum footprint for eventual certainty on every input is $`2L-2`$. At a sufficiently small nonzero anisotropy, the minimum drops to four. The [footprint proof](footprint.md) gives the layouts and a physical-time lower bound which holds for every allowed schedule. The [optimized timing proof](optimized-timing.md) gives explicit schedules on the same four sites.
 
-On the four corners of a plaquette, repeat a $`\delta`$-independent period $`T>0`$ containing each of the four tests. If the distinct isotropic energies have distinct phases at $`T`$, the worst-case deadline is $`\Theta_{L,p,T,\mathrm{schedule}}(\delta^{-2})`$. The [fixed cadence proof](fixed-cadence.md) treats arbitrary fixed offsets within such a period. A sufficient condition for the phase assumption is $`0<T<2\pi/8`$, since the spectral width of $`H_0`$ is eight.
+On the four corners of a plaquette, repeat a $`\delta`$-independent period $`T\gt 0`$ containing each of the four tests. If the distinct isotropic energies have distinct phases at $`T`$, the worst-case deadline is $`\Theta_{L,p,T,\mathrm{schedule}}(\delta^{-2})`$. The [fixed cadence proof](fixed-cadence.md) treats arbitrary fixed offsets within such a period. A sufficient condition for the phase assumption is $`0\lt T\lt 2\pi/8`$, since the spectral width of $`H_0`$ is eight.
 
 ## Fourier sectors
 
@@ -53,7 +53,7 @@ Write $`g_L`$ for the smallest positive gap between distinct energies of $`H_0`$
 \delta_L=\min(1,g_L/8).
 ```
 
-The adjacent spacings of the ordered distinct cycle eigenvalues are $`4\sin((2r+1)\pi/L)\sin(\pi/L)`$ for $`0\leq r<L/2`$. Their minimum is $`\alpha_L`$. Two distinct joint sectors with the same isotropic energy therefore have anisotropic gap at least $`\alpha_L|\delta|`$. Across different isotropic energies, the gap is at least $`g_L-4|\delta|\geq g_L/2`$ for $`0<|\delta|\leq\delta_L`$. Because the cycle spectrum at even $`L`$ is symmetric, the two sectors with vertical energies $`2`$ and $`2\cos(2\pi/L)`$ can both lie at isotropic energy zero. Their split attains the within-cluster lower bound. Thus in this regime the energy eigenspaces are the joint sectors and the minimum distinct energy gap is exactly
+The adjacent spacings of the ordered distinct cycle eigenvalues are $`4\sin((2r+1)\pi/L)\sin(\pi/L)`$ for $`0\leq r\lt L/2`$. Their minimum is $`\alpha_L`$. Two distinct joint sectors with the same isotropic energy therefore have anisotropic gap at least $`\alpha_L|\delta|`$. Across different isotropic energies, the gap is at least $`g_L-4|\delta|\geq g_L/2`$ for $`0\lt |\delta|\leq\delta_L`$. Because the cycle spectrum at even $`L`$ is symmetric, the two sectors with vertical energies $`2`$ and $`2\cos(2\pi/L)`$ can both lie at isotropic energy zero. Their split attains the within-cluster lower bound. Thus in this regime the energy eigenspaces are the joint sectors and the minimum distinct energy gap is exactly
 
 ```math
 \Delta_\delta=\alpha_L|\delta|.

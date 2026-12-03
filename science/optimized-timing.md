@@ -4,7 +4,7 @@ Install the four plaquette sites $`S=C=\{0,1\}^2`$. Let $`\varepsilon\in(0,1)`$ 
 
 ## Comparing a burst with freely evolved site amplitudes
 
-Order the installed sites as $`v_1,\ldots,v_m`$, with $`m=4`$. A burst tests site $`v_j`$ at time $`t_j`$ measured from its start, where $`0=t_1<t_2<\cdots<t_m=\beta`$. Write $`U_\delta(t)=e^{-itH_\delta}`$. When a normalized state $`x`$ enters the burst, define the free sampling map by
+Order the installed sites as $`v_1,\ldots,v_m`$, with $`m=4`$. A burst tests site $`v_j`$ at time $`t_j`$ measured from its start, where $`0=t_1\lt t_2\lt \cdots\lt t_m=\beta`$. Write $`U_\delta(t)=e^{-itH_\delta}`$. When a normalized state $`x`$ enters the burst, define the free sampling map by
 
 ```math
 (Fx)_j=\langle v_j|U_\delta(t_j)x\rangle .
@@ -13,7 +13,7 @@ Order the installed sites as $`v_1,\ldots,v_m`$, with $`m=4`$. A burst tests sit
 Let $`a_j`$ be the amplitude of the click at test $`j`$ on the unnormalized state conditioned on all earlier tests missing. These alternatives are disjoint. Unitarity between tests and the orthogonal decomposition at each test give the total click probability $`\sum_j|a_j|^2`$. The contribution removed by test $`i`$ from the freely evolved state at time $`t_j`$ is $`a_i U_\delta(t_j-t_i)|v_i\rangle`$. Thus
 
 ```math
-(Fx)_j=a_j+\sum_{i<j}\langle v_j|U_\delta(t_j-t_i)|v_i\rangle a_i .
+(Fx)_j=a_j+\sum_{i\lt j}\langle v_j|U_\delta(t_j-t_i)|v_i\rangle a_i .
 ```
 
 This triangular matrix has at most $`m`$ entries of modulus at most one in each row and column, so its Euclidean operator norm is at most $`m`$. It follows that
@@ -24,7 +24,7 @@ This triangular matrix has at most $`m`$ entries of modulus at most one in each 
 
 The same argument applies to any list of $`M`$ local tests, with denominator $`M^2`$ and all sample times measured from the start of the list.
 
-Let $`E_1<\cdots<E_r`$ be the distinct energies at the chosen $`\delta`$, with projectors $`\Pi_a`$ and minimum gap $`\Delta_\delta`$. In the small nonzero detuning range of the [Fourier analysis](model.md#fourier-sectors), these are the joint Fourier sectors. Within the $`a`$th sector, free evolution multiplies row $`j`$ of the site restriction by $`e^{-it_jE_a}`$. In particular, the fixed positive gaps leave the singular values on each sector intact. With $`\kappa_L`$ the least singular value of the plaquette restriction over the sectors, this gives
+Let $`E_1\lt \cdots\lt E_r`$ be the distinct energies at the chosen $`\delta`$, with projectors $`\Pi_a`$ and minimum gap $`\Delta_\delta`$. In the small nonzero detuning range of the [Fourier analysis](model.md#fourier-sectors), these are the joint Fourier sectors. Within the $`a`$th sector, free evolution multiplies row $`j`$ of the site restriction by $`e^{-it_jE_a}`$. In particular, the fixed positive gaps leave the singular values on each sector intact. With $`\kappa_L`$ the least singular value of the plaquette restriction over the sectors, this gives
 
 ```math
 \|F\Pi_a x\|=\|P_S\Pi_a x\|\ge\kappa_L\|\Pi_a x\| .
@@ -62,7 +62,7 @@ If the splitting is uncalibrated, run $`K`$ bursts at each successive scale $`W_
 
 When the energies are known, there is also a deterministic schedule at the same time scale. Set $`W=\max(4\pi/\Delta_\delta,2\beta)`$ and choose a period $`\tau\in[W,2W]`$. In every period, wait $`\tau-\beta`$ before the burst, then run the four tests at the prescribed positive gaps.
 
-There are $`D=r(r-1)/2`$ distinct unordered pairs of energy labels. Take $`\eta=1/(2D)`$. For one gap $`g=|E_a-E_b|`$, a phase distance $`|1-e^{-ig\tau}|<\eta`$ requires $`g\tau`$ to lie within $`(\pi/2)\eta`$ of a multiple of $`2\pi`$. Among the scaled interval of length $`gW`$, at most $`gW/(2\pi)+2`$ such arcs can intersect it. The excluded fraction of periods is bounded above by $`(1/2+2\pi/(gW))\eta\le\eta`$. The union over all pairs excludes at most half of the interval. A period among the remaining values has phase separation at least $`\eta`$ between every pair of energy sectors.
+There are $`D=r(r-1)/2`$ distinct unordered pairs of energy labels. Take $`\eta=1/(2D)`$. For one gap $`g=|E_a-E_b|`$, a phase distance $`|1-e^{-ig\tau}|\lt \eta`$ requires $`g\tau`$ to lie within $`(\pi/2)\eta`$ of a multiple of $`2\pi`$. Among the scaled interval of length $`gW`$, at most $`gW/(2\pi)+2`$ such arcs can intersect it. The excluded fraction of periods is bounded above by $`(1/2+2\pi/(gW))\eta\le\eta`$. The union over all pairs excludes at most half of the interval. A period among the remaining values has phase separation at least $`\eta`$ between every pair of energy sectors.
 
 To bound its click probability, include the prewait in the free sampling map $`F_\tau=FU_\delta(\tau-\beta)`$. With no intervening tests, the site samples in $`N`$ periods would be $`F_\tau U_\delta(n\tau)x`$ for $`n=0,\ldots,N-1`$. For every unequal energy pair, the modulus of its normalized geometric sum in this list is at most $`2/(N\eta)`$. Taking $`N\ge4(r-1)/\eta`$ makes the resulting row sum at most $`1/2`$. The same comparison with the diagonal blocks as above gives
 
