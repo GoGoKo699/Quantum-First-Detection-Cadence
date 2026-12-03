@@ -1,0 +1,20 @@
+# Quantum First-Detection Cadence
+
+> Projective local first detection of an unknown single-particle state on a fixed even square torus with weak hopping anisotropy.
+
+The installed site set is fixed before the unknown input. Site tests stop at the first click. The key comparison is physical elapsed time on the same four-corner plaquette. A fixed nonaliasing cadence takes inverse-square detuning time. Gap-resolving waits attain inverse-linear time, also a lower bound for arbitrary timing in the intermediate footprint range. The asymptotics are at fixed lattice size and confidence.
+
+## Scientific questions
+
+- [Project overview](README.md): headline result, scope and reproduction.
+- [Model and exact statements](science/model.md): assumptions, timing and guarantees.
+- [Detector footprint](science/footprint.md): joint eigenspaces, isotropic two-row array and deadline lower bounds.
+- [Fixed cadence](science/fixed-cadence.md): loss per period and worst-case survival.
+- [Optimized timing](science/optimized-timing.md): sequential local tests, averaged or deterministic waits and timing without detuning calibration.
+- [Size and timing limitations](science/scope-and-prior-work.md): dependence on size, measurement counts and jitter.
+- [Prior work](references/RELATED_WORK.md): static observability, recurrence and randomized first detection.
+
+## Study and verify
+
+- [Learning route](learning/README.md): educational source, project bridge and ordered milestones.
+- [Verification](verification/README.md): commands, sample outputs and exact numerical coverage.
