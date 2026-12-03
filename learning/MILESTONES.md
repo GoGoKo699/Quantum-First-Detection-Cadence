@@ -2,6 +2,8 @@
 
 The first **11 background milestones** build the operational model, from one site test to a worst-case deadline. The **19 narrative milestones** use that model to derive the footprint thresholds, the universal time lower bound, the two timing laws, and their joint interpretation. Each milestone identifies earlier dependencies and the scientific step it supports. Read the [anchor bridge](FIRST_DETECTION_BRIDGE.md) alongside the map.
 
+For the Markov-clock application, use the [measurement and clock bridge](MARKOV_CLOCK_BRIDGE.md) with M03–M05 for outcome maps, M19–M22 for dark-mode leakage, and M24 and M26 for the conditional click bound and elapsed time.
+
 ## Background and preliminaries
 
 ### M01 One particle on a periodic lattice

@@ -9,5 +9,6 @@ A projective test changes the surviving state after each null result. A clock th
 | How does a fixed cadence retain an almost-dark state? | [Periodic no-click evolution](fixed-cadence.md) |
 | How do longer waits give a uniform chance of finding the particle? | [Optimized timing](optimized-timing.md) |
 | How do size, test count and jitter affect the guarantee? | [Scope and prior work](scope-and-prior-work.md) |
+| How does a Markov clock lift the exact darkness of an alternating schedule? | [Two-gap Markov clock](markov-clock.md) |
 
 The asymptotic deadline statements hold at fixed finite lattice size as the anisotropy tends to zero. The size-dependent estimates give a bracket under an explicit small-detuning condition. The [verifier](../verification/README.md) checks finite instances of the geometry and timing predictions.

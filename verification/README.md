@@ -25,3 +25,15 @@ Representative values at $`\delta=10^{-4}`$ are shown below. The random-wait col
 | 6 | 2.508750 | 11.996167 | 0.02764 |
 
 The rank checks group energies rounded to eleven decimal places and use a singular-value cutoff of $`10^{-10}`$. The timing checks apply to the listed lattices and detunings. The general statements follow from the proofs of the [footprint thresholds](../science/footprint.md), [fixed-cadence deadline](../science/fixed-cadence.md), and [optimized timing](../science/optimized-timing.md).
+
+## Two-gap Markov clock
+
+The [clock proof](../science/markov-clock.md) gives the uniform deadline and the exact origin ranks. Run the numerical and interval checks from the repository root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python3 verification/verify_clock_gaps.py
+python3 -m pip install mpmath
+python3 verification/verify_clock_ranks.py
+```
+
+The first script uses NumPy to reproduce the dark dimensions, the two axis slopes, an IID gap at zero detuning, and several points in the joint crossover. The second uses outward interval arithmetic. It certifies positive smallest singular values for the four-power and detuning stacks over $`0\leq 1/q\leq1/2`$ at fixed $`K`$. The separate interval dependency is only needed for the rank certificate.
