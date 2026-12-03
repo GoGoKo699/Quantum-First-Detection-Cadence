@@ -1,0 +1,14 @@
+# Related work
+
+The [scope note](../science/scope-and-prior-work.md) compares tasks and conclusions with the closest first-detection, recurrence and graph-observability work. This bibliography gives the original papers for the ingredients used in the proofs.
+
+| Topic | Source | Role here |
+| --- | --- | --- |
+| Sequential projective first detection | Friedman, Kessler and Barkai, *Quantum walks: The first detected passage time problem*, Phys. Rev. E 95, 032141 (2017). [Paper](https://doi.org/10.1103/PhysRevE.95.032141) · [Open preprint](https://arxiv.org/abs/1611.05676) | No-click evolution and detection amplitudes. The educational bridge uses the ring examples. |
+| Dark and bright parts of a quantum walk | Thiel, Mualem, Meidan, Barkai and Kessler, *Dark states of quantum search cause imperfect detection*, Phys. Rev. Research 2, 043107 (2020). [Paper](https://doi.org/10.1103/PhysRevResearch.2.043107) | Energy-eigenspace criterion for darkness in repeated detection. |
+| Near-resonance first detection | Liu, Yin, Ziegler and Barkai, *Quantum walks: The mean first detected transition time*, Phys. Rev. Research 2, 033113 (2020). [Paper](https://doi.org/10.1103/PhysRevResearch.2.033113) | Divergence of fixed-rate mean first-transition time near a merged phase. |
+| Restarted monitored recurrence | Yin et al., *Restart uncertainty relation for monitored quantum dynamics*. [Preprint](https://arxiv.org/abs/2401.01307) · Yin et al., *Resonances of recurrence time of monitored quantum walks*. [Preprint](https://arxiv.org/abs/2506.19832) | Slow eigenvalues and finite-cap broadening for a return experiment near a quasienergy merger. |
+| Independently randomized probing | Kessler, Barkai and Ziegler, *First-detection time of a quantum state under random probing*, Phys. Rev. A 103, 022222 (2021). [Paper](https://doi.org/10.1103/PhysRevA.103.022222) | Randomized detection intervals and elapsed-time accounting. |
+| Optimization of random measurements | Del Vecchio Del Vecchio and Majumdar, *Optimal detection of quantum states via projective measurements*, J. Phys. A 59, 035001 (2026). [Paper](https://doi.org/10.1088/1751-8121/ae34fe) | Optimal measurement rate and survival statistics for a fully connected hopping model. |
+| Torus observability | Notarstefano and Parlangeli, *Observability and Reachability of Simple Grid and Torus Graphs*, IFAC World Congress (2011). [Paper](https://skoge.folk.ntnu.no/prost/proceedings/ifac11-proceedings/data/html/papers/3618.pdf) | Product-graph observability by local nodes. |
+| Minimum torus control placement | Li, Li, Liu and Hu, *Minimal Controllability of Sphere and Torus Grid Graphs*, IEEE Trans. Autom. Control (2026). [Record](https://doi.org/10.1109/TAC.2026.3698015) | Static minimum control placement for torus grid Laplacians. The [footprint proof](../science/footprint.md) reconstructs the equal-sided even case directly. |
