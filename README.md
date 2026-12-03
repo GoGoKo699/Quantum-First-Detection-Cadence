@@ -14,6 +14,8 @@ At exact isotropy, $`2L-2`$ sites are necessary and sufficient for eventual dete
 
 On the plaquette, a [deterministic period tuned to the energy gaps or a randomized wait window](science/optimized-timing.md) attains the inverse-linear law. The [fixed-cadence proof](science/fixed-cadence.md) gives the matching inverse-square law for a period independent of $`\delta`$. Both laws allow positive time between successive site tests. The [size and timing analysis](science/scope-and-prior-work.md) gives explicit upper bounds and conditions for jitter, and identifies separately the number of tests needed on the adjacent plaquette.
 
+The [two-gap Markov clock](science/markov-clock.md) isolates the effect of waiting order on the $`4\times4`$ torus. Exact alternation leaves four common dark dimensions. A repeat probability $`p`$ and a gap detuning $`\epsilon`$ restore detection on the elapsed-time scale $`q/(p+\epsilon^2)`$, uniformly near alternation at fixed confidence. The IID clock with the same gap marginals takes time of order $`q`$. The stationary clock model comes from [Quantum-Recurrence-Clock-Correlations](https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations).
+
 ## Read and reproduce the result
 
 - [Scientific account](science/README.md) for definitions, proofs and limitations.
