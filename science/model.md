@@ -17,7 +17,7 @@ For a chosen confidence $`p\in(0,1)`$, let $`T_p^\star(m,\delta)`$ be the infimu
 Q_{v_n}U_\delta(t_n)\cdots Q_{v_1}U_\delta(t_1)
 ```
 
-to the starting vector. Its survival probability is the squared norm. For a mixed state with density matrix $`\rho`$ and no-click operator $`F`$, the survival probability is $`\operatorname{Tr}(F^\dagger F\rho)`$.
+to the starting vector. Its survival probability is the squared norm. For a mixed state with density matrix $`\rho`$ and no-click operator $`F`$, the survival probability is $`\mathrm{Tr}(F^\dagger F\rho)`$.
 
 ## Physical-time frontier
 

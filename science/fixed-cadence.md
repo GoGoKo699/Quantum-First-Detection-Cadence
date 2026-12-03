@@ -10,7 +10,7 @@ Use the [torus model](model.md) at fixed even $`L\ge4`$ and write $`U_\delta(t)=
 F_\delta= U_\delta(T-s_r)\,Q_r U_\delta(s_r-s_{r-1})\cdots Q_1 U_\delta(s_1).
 ```
 
-Assume distinct eigenvalues of $`H_0`$ give distinct phases under $`E\mapsto e^{-iTE}`$. The condition $`0\lt T\lt 2\pi/(\max\operatorname{spec}(H_0)-\min\operatorname{spec}(H_0))`$ suffices. Write $`\rho(F_\delta)`$ for the spectral radius. There exist $`a,b,\delta_0\gt 0`$ such that
+Assume distinct eigenvalues of $`H_0`$ give distinct phases under $`E\mapsto e^{-iTE}`$. The condition $`0\lt T\lt 2\pi/(\max\mathrm{spec}(H_0)-\min\mathrm{spec}(H_0))`$ suffices. Write $`\rho(F_\delta)`$ for the spectral radius. There exist $`a,b,\delta_0\gt 0`$ such that
 
 ```math
 a\delta^2 \le 1-\rho(F_\delta)^2 \le b\delta^2

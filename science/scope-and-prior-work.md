@@ -17,7 +17,7 @@ For all $`v\in C`$, $`|\psi(v)|^2=\kappa_L^2/4`$, where $`\kappa_L=4\sin^2(\pi/L
 
 ```math
 P_{\rm click}=1-\|z\|^2
-=2\operatorname{Re}\sum_{j=1}^N\overline{f_j}a_j-\|u-z\|^2,
+=2\mathrm{Re}\sum_{j=1}^N\overline{f_j}a_j-\|u-z\|^2,
 \qquad
 \sum_{j=1}^N |a_j|^2=P_{\rm click}.
 ```

@@ -20,7 +20,7 @@ The paper's formalism starts with the projection onto a detection subspace and i
 | $`1-\widehat D`$ | $`Q_v=I-P_v`$ | The projection applied after a null result. |
 | $`U(\tau)`$ | $`U_\delta(t)=e^{-iH_\delta t}`$ | Free evolution for the specified wait. The subscript labels the hopping anisotropy. |
 | $`\phi_n,\ F_n=\lvert\phi_n\rvert^2`$ | The first-click amplitude and its squared modulus at test $`n`$ | The incoming state already includes the preceding null tests. |
-| $`S_n`$ | $`\|K_n\psi\|^2`$ for one schedule | The survival probability from initial vector $`\psi`$, where $`K_n`$ is the product through the first $`n`$ tests. |
+| $`S_n`$ | $`\lVert K_n\psi\rVert^2`$ for one schedule | The survival probability from initial vector $`\psi`$, where $`K_n`$ is the product through the first $`n`$ tests. |
 | $`n\tau`$ at constant cadence | The sum of the actual waits through test $`n`$ | The elapsed physical time, including any gaps between tests at different sites. |
 
 ## Work through a two-site detector
